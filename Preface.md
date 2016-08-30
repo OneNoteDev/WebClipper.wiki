@@ -26,11 +26,13 @@ Finally, Web Clipper v2 suffered from **performance issues** as the result of a 
 
 If I could choose three words to describe Web Clipper v3's new architectural goals, they would be "**modifiability**", "**performance**", and "**testability**". We knew that without all three, it would be difficult to iterate quickly on new features and delight users.
 
-Over the course of several months, we broke apart the old code base and cobbled it back together in a different form. We had to rethink how we were to rewrite the Web Clipper, and we figured that it boiled down to two key principles:
+Over the course of several months, we broke apart the old code base and cobbled it back together in a different form. We had to rethink about how we were to rewrite the Web Clipper, and we figured that it boiled down to three key principles:
 
 1. **Plan for the [quality attributes](https://msdn.microsoft.com/en-us/library/ee658094.aspx) you care about right from the beginning**. Don't be afraid to commit the time necessary to come up with a software design that meets your goals. The days you put into this will pay dividends for the years to come.
 
 2. **Leverage open-source projects where appropriate to solve problems you run into**. Especially so in the world of web, if you want to get something done, somebody might have already came up with a tried and tested solution. Do not be afraid to use it.
+
+3. **Test aggressively**. Don't limit yourself to writing unit tests for pure functions. Plan tests for things like UI component rendering logic and HTTP requests too!
 
 First of all, we took extra care to ensure that everything (especially our UI components) were modular. We investigated a selection of different UI frameworks, and we made the decision to use a UI framework called [Mithril](https://github.com/lhorie/mithril). Using the framework, we enforced a strict tree-like structure for our rendering logic, allowing us to drill down and test individual components in isolation, as well as write tests for multiple components working together at higher levels of the tree. This also meant that we were able to easily replace UI components as we continued iterating on our interface designs.
 
