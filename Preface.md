@@ -34,7 +34,7 @@ Over the course of several months, we broke apart the old code base and cobbled 
 
 3. **Use the right tool for the job**. You probably heard this one before, but it's always worth reiterating. For example, you can use ASP.NET Razor to write the UI for your web extension, but chances are, it's going to be really, really painful.
 
-4. **Test aggressively**. Don't limit yourself to writing unit tests for pure functions. Plan tests for things like UI component rendering logic and HTTP requests too!
+4. **Test aggressively**. Before writing anything, ask yourself if your design is testable. Don't limit yourself to just writing unit tests for pure functions. Plan tests for things like UI component rendering logic and HTTP responses too!
 
 First of all, we took extra care to ensure that everything (especially our UI components) were modular. We investigated a selection of different UI frameworks, and we made the decision to use a UI framework called [Mithril](https://github.com/lhorie/mithril). Using the framework, we enforced a strict tree-like structure for our rendering logic, allowing us to drill down and test individual components in isolation, as well as write tests for multiple components working together at higher levels of the tree. This also meant that we were able to easily replace UI components as we continued iterating on our interface designs.
 
