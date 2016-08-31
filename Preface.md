@@ -32,7 +32,7 @@ Over the course of several months, we broke apart the old code base and cobbled 
 
 2. **Leverage open-source projects where appropriate to solve problems you run into**. Especially so in the world of web, if you want to get something done, somebody might have already came up with a tried and tested solution. Do not be afraid to use it.
 
-3. **Use the right tool for the job**. You probably heard this one before, but it's always worth reiterating. You can use ASP.NET Razor to write the UI for your web extension, but chances are, it's going to be really, really painful.
+3. **Use the right tool for the job**. You probably heard this one before, but it's always worth reiterating. For example, you can use ASP.NET Razor to write the UI for your web extension, but chances are, it's going to be really, really painful.
 
 4. **Test aggressively**. Don't limit yourself to writing unit tests for pure functions. Plan tests for things like UI component rendering logic and HTTP requests too!
 
