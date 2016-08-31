@@ -4,7 +4,7 @@ It looks like you're wanting to know more about the Web Clipper.
 
 It has been more than two years since we first released the OneNote Web Clipper in early 2014. When it first started out, the extension had only one function, that is, [to take a full-page screenshot of the user's current web page](https://blogs.office.com/2014/03/17/onenote-clipper-clip-the-web-right-to-onenote/). 
 
-![Web Clipper v1](https://raw.githubusercontent.com/OneNoteDev/WebClipper/wiki/docs/assets/clipper-v1.png?token=AE0-T1RO_PB3LM26A426MXc9P8rpmQgKks5XydqawA%3D%3D)
+![Web Clipper v1](https://raw.githubusercontent.com/OneNoteDev/WebClipper/wiki/docs/assets/clipper-v1.png)
 
 While this was a decent first start, we quickly learned that users wanted more tools to extract meaningful content from web pages. Less than a year later, we began work on what we dubbed [Web Clipper v2](https://blogs.office.com/2015/03/12/onenote-clipper-2-0-introducing-powerful-intelligent-web-clipping-tool/). With this version, we added the ability for users to select and clip a partial screenshot of the current web page - known as 'Region' mode. We also added the ability for the Web Clipper to determine if a page can be best described as an article, product, or recipe. The extension would then extract out the content of the page minus all the elements we thought the user wouldn't want, such as adverts, and format the content in a meaningful way. For example, if we detected that the page was a recipe, we would extract the ingredients and steps and format it nicely for the user to add to their notebook. Finally, we added the simple but highly-requested ability for the user to save the clip to any section in their notebooks.
 
