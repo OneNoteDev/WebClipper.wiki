@@ -6,8 +6,3 @@
 
 - [[Extension|Extension]]
 - [[Logging|Logging]]
-
-**Implementation**
-
-- [[Mithril]]
-- [[Communicator|Communicator]]
