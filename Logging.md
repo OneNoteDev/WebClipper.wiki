@@ -4,13 +4,13 @@ This page is written to give you an overview of our logging infrastructure, as w
 
 We group usages of the Web Clipper into **sessions** - the interaction between a single user and the Web Clipper within a single tab. Sessions provide an easy way to group user actions, events, and failures in a well-defined manner. Sessions start when an [extension worker](https://github.com/OneNoteDev/WebClipper/blob/master/src/scripts/extensions/extensionWorkerBase.ts) is constructed in response to the start of the interaction between the user and the Web Clipper in a tab. More information about the extension worker can be found in the [[Extension|Extension]] page.
 
-Typically, an extension worker is created when the user invokes the Web Clipper. Sessions may also start when the extension initiates an interaction with the user. For example, when the Web Clipper is updated and changelogs are shown to the user in the current page. Sessions end when the user signs out or navigates away from the current page.
+Typically, an extension worker is created when the user invokes the Web Clipper. Sessions may also start when the extension initiates an interaction with the user. For example, when the Web Clipper is updated and change logs are shown to the user in the current page. Sessions end when the user signs out or navigates away from the current page.
 
 A common example of a full session would be a user invoking the Web Clipper on a page, signing in, clipping, then finally navigating away from the current page. 
 
 #Telemetry
 
-Due to the closed-source nature of our telemetry library, we are unable to include it in this repository, and you will find that there are references in our build script that pull in these files during our internal build process. **You are able to opt out of Microsoft's telemetry by simply building this project locally**, as the telemetry library lives in a seperate, private repository.
+Due to the closed-source nature of our telemetry library, we are unable to include it in this repository, and you will find that there are references in our build script that pull in these files during our internal build process. **You are able to opt out of Microsoft's telemetry by simply building this project locally**, as the telemetry library lives in a separate, private repository.
 
 Additionally, by [enabling console logging](https://github.com/OneNoteDev/WebClipper/wiki/Logging#console-logging) on the production-version Web Clipper (i.e., the extension downloaded from browser-specific stores), you will be able to see the events and their properties being logged to our telemetry endpoint in full transparency.
 
